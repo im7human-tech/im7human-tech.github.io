@@ -107,3 +107,4 @@ footer .langs a{color:#c9d3e6}
  .top .btn{display:none}.steps{gap:28px}
  .top .langs .long{display:none}.top .langs .short{display:inline}.top .langs a{padding:4px 7px}
 }
+.btn{white-space:nowrap}
