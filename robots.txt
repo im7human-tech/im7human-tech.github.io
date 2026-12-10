@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://im7human-tech.github.io/sitemap.xml
