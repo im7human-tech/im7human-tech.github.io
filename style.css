@@ -19,6 +19,7 @@ header.top{position:sticky;top:0;z-index:10;background:rgba(11,23,48,.92);backdr
 .btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;text-decoration:none;border-radius:999px;
 padding:14px 24px;font-size:16px;transition:transform .15s,background .15s,box-shadow .15s;border:0;cursor:pointer}
 .btn:hover{transform:translateY(-1px)}
+.btn{white-space:nowrap}
 .btn-main{background:var(--accent);color:#04130b;box-shadow:0 8px 24px rgba(31,185,120,.35)}
 .btn-main:hover{background:#27cf88}
 .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.22)}
@@ -107,4 +108,42 @@ footer .langs a{color:#c9d3e6}
  .top .btn{display:none}.steps{gap:28px}
  .top .langs .long{display:none}.top .langs .short{display:inline}.top .langs a{padding:4px 7px}
 }
-.btn{white-space:nowrap}
+
+/* ---- SafeDeal additions ---- */
+.logo .mark{width:28px;height:28px;flex:none}
+.top nav a.on{opacity:1;font-weight:700}
+.ph-ava img,.bc-head img{width:100%;height:100%;border-radius:inherit;display:block}
+.ph-ava{overflow:hidden}
+.hub-hero{text-align:center;padding-bottom:120px}
+.hub-hero .wrap{display:block}
+.hub-hero .lead{margin-inline:auto;max-width:640px}
+.hub-hero .eyebrow{margin-inline:auto}
+.bots{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:-80px;position:relative}
+.botcard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 20px 50px rgba(11,23,48,.12);display:flex;flex-direction:column}
+.bc-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.bc-head .av{width:58px;height:58px;border-radius:16px;overflow:hidden;flex:none}
+.bc-head h3{margin:0;font-size:23px}
+.bc-tag{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--accent2)}
+[dir=rtl] .bc-tag{letter-spacing:0}
+.botcard.deal .bc-tag{color:#1d6fd8}
+.botcard p{margin:0 0 14px;color:var(--ink2)}
+.botcard ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:8px}
+.botcard li{padding-inline-start:26px;position:relative;font-size:15.5px}
+.botcard li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--accent);font-weight:800}
+.bc-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.btn-line{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-line:hover{border-color:#b9c4d6}
+.btn-blue{background:#1d6fd8;color:#fff;box-shadow:0 8px 24px rgba(29,111,216,.3)}
+.btn-blue:hover{background:#2a7ff0}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cross{background:linear-gradient(135deg,#eef5ff,#eefaf4);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:46px 0}
+.cross .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.cross img{width:64px;height:64px;border-radius:16px}
+.cross div{flex:1;min-width:240px}
+.cross h2{font-size:24px;margin:0 0 4px}.cross p{margin:0;color:var(--ink2)}
+.final-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.final .btn-blue{background:#fff;color:#0b4a30;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+@media (max-width:900px){.bots{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){.top .wrap{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;row-gap:6px}
+ .top nav{display:flex;order:3;width:100%;margin:0;gap:18px;overflow-x:auto;font-size:14px}}
+@media (max-width:560px){.grid4{grid-template-columns:1fr}}
